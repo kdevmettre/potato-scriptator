@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Store small scripts and run them on the pages you choose, on page load or on click of the extension button.",
   "author": "KDesmettre",
-  "homepage_url": "https://forgejo.localhost/KDesmettre/Potato-scriptator",
+  "homepage_url": "https://github.com/kdevmettre/potato-scriptator",
   "action": {
     "default_icon": {
       "16": "icons/icon-16.png",
