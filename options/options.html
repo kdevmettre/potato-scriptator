@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Options</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --text: #24292e;
+      --panel: #ffffff;
+      --panel-border: #d0d5dd;
+      --hover: #e9edf1;
+      --divider: #e1e4e8;
+      --accent: #4caf7d;
+      --accent-error: #e5484d;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #1f2430;
+      --text: #f2f4f8;
+      --panel: #2b3242;
+      --panel-border: #39415a;
+      --hover: #39415a;
+      --divider: #39415a;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 13px/1.5 system-ui, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    h1 {
+      font-size: 18px;
+      margin: 0 0 4px;
+    }
+
+    h2 {
+      font-size: 14px;
+      margin: 24px 0 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th {
+      text-align: left;
+      padding: 4px 6px;
+    }
+
+    td {
+      padding: 4px 6px;
+      vertical-align: top;
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--panel-border);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font: inherit;
+      box-sizing: border-box;
+    }
+
+    textarea.script {
+      font-family: ui-monospace, monospace;
+      min-height: 64px;
+      resize: vertical;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    button {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    button:hover {
+      background: var(--hover);
+    }
+
+    button.delete {
+      border-color: var(--accent-error);
+      padding: 4px 10px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--divider);
+      margin: 24px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🥔 Potato scriptator</h1>
+
+  <h2>Scripts</h2>
+
+  <form id="scripts-form">
+      <table id="scripts">
+        <thead>
+          <tr>
+            <th>Site</th>
+            <th>Script</th>
+            <th>Event</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+
+      <button id="add-row" type="button">+</button>
+
+    <button type="submit">Save</button>
+  </form>
+
+  <hr>
+
+  <div>
+    <h2>Theme</h2>
+    <select id="theme">
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+    </select>
+  </div>
+
+  <hr>
+
+  <div>
+    <h2>Export</h2>
+    <button id="export">Export</button>
+  </div>
+
+  <hr>
+
+  <div>
+  <h2>Import</h2>
+    <form id="import">
+      <input id="import-file" type="file"/>
+    </form>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+
+</html>
