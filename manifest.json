@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "potato-scriptator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Store small scripts and run them on the pages you choose, on page load or on click of the extension button.",
   "author": "KDesmettre",
   "homepage_url": "https://github.com/kdevmettre/potato-scriptator",
